@@ -34,8 +34,8 @@ changed in the settings. If an instructor forbids AI, it automatically does even
 
 ## Using the dashboard
 
-- **🏠 Home:** what's due this week, what's ready for you, and a "Next up" card. Click **Open** on any assignment.
-- **📝 Assignment:**
+- **Home:** what's due this week, what's ready for you, and a "Next up" card. Click **Open** on any assignment.
+- **Assignment:**
   1. **What's required:** a plain-language checklist, plus questions to ask your instructor.
   2. **Agent's help:** the outline (or, if the instructor forbids AI, a checklist), with a Word download.
   3. **Check & submit:** drop the file you wrote, then **Check my work**, then **Submit to iClass** (or **Save as draft in iClass**). A confirmation box always appears first.
