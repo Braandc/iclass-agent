@@ -40,8 +40,8 @@ changed in the settings. If an instructor forbids AI, it automatically does even
   2. **Agent's help:** the outline (or, if the instructor forbids AI, a checklist), with a Word download.
   3. **Check & submit:** drop the file you wrote, then **Check my work**, then **Submit to iClass** (or **Save as draft in iClass**). A confirmation box always appears first.
   4. **Submission:** the iClass receipt, the check of what iClass actually received, and the history.
-- **📬 Submissions:** every check and submission.
-- **⚙️ Settings:** iClass connection and "Check iClass now", how the agent helps (fixed: assist only) with a per-course
+- **Submissions:** every check and submission.
+- **Settings:** iClass connection and "Check iClass now", how the agent helps (fixed: assist only) with a per-course
   overview, and reminder timing.
 
 ## What the agent does by itself
