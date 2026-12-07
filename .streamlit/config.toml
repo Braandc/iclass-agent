@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#2563eb"
+base = "light"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+address = "localhost"
+headless = true
